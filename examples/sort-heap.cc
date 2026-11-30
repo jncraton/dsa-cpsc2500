@@ -21,19 +21,22 @@ void sift_down(std::vector<int> &A, int start, int end) {
   }
 }
 
+void build_heap(std::vector<int> &A) {
+  int n = static_cast<int>(A.size());
+  for (int i = n / 2 - 1; i >= 0; --i) {
+    sift_down(A, i, n - 1);
+  }
+}
+
 void heapsort(std::vector<int> &A) {
   int n = static_cast<int>(A.size());
   if (n <= 1) {
     return;
   }
 
-  // Build max heap
-  for (int i = n / 2 - 1; i >= 0; i--) {
-    sift_down(A, i, n - 1);
-  }
+  build_heap(A);
 
-  // Extract elements
-  for (int i = n - 1; i > 0; i--) {
+  for (int i = n - 1; i > 0; --i) {
     std::swap(A[0], A[i]);
     sift_down(A, 0, i - 1);
   }
