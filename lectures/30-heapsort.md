@@ -127,7 +127,7 @@ void heapsort(std::vector<int> &A) {
 
 ## Complexity Analysis
 
-- Time: $O(n \log n)$ (Best, Average, Worst)
+- Time: $O(n \log n)$
 - Space: $O(1)$ (In-place)
 - Typically slower than Quicksort by constant factor
 - Guaranteed $O(n \log n)$ performance vs $O(n^2) for quicksort
@@ -139,9 +139,3 @@ void heapsort(std::vector<int> &A) {
 - Extract $k$ times: $O(k \log n)$
 - Total: $O(n + k \log n)$
 - Significant improvement if $k \ll n$
-
-## Best Case: Equal Keys
-
-- All records have same key
-- Removemax becomes $O(1)$
-- Total time: $O(n)$
