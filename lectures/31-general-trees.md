@@ -20,11 +20,7 @@ learning_objectives:
 
 ## Terminology
 
-- Out-degree: number of children
-- Forest: collection of trees
-- Parent: node above a child
-- Sibling: nodes sharing a parent
-- Ancestor: any node on path to root
+- Out-degree or branching factor is number of children per node
 
 ## General Tree ADT
 
@@ -39,15 +35,13 @@ learning_objectives:
 - `rightSibling()`
 - Children traversed like a list
 
----
-
 ## Preorder Traversal
 
 - Visit root first
 - Visit subtrees left to right
 - Recursive approach
 
-## Preorder Code
+---
 
 ```cpp
 static void preorder(GTNode rt) {
@@ -66,7 +60,6 @@ static void preorder(GTNode rt) {
 
 ## Union/Find Problem
 
-- Disjoint sets: no shared members
 - FIND: determine if in same set
 - UNION: merge two sets
 
@@ -131,7 +124,3 @@ static void preorder(GTNode rt) {
 | Space | $O(n)$ | $O(n)$ (minimal) |
 | Access Time | $O(\text{height})$ | $O(n)$ |
 | Flexibility | High | Low |
-
-## Exercise
-
-Design a system to represent a corporate hierarchy. Which representation is best for a mobile app with frequent lookups?
