@@ -60,6 +60,17 @@ void sift_down(std::vector<int> &A, int start, int end) {
 - Time complexity: $O(n)$
 - Efficiently organizes data for extraction
 
+---
+
+```cpp
+void build_heap(std::vector<int> &A) {
+  int n = static_cast<int>(A.size());
+  for (int i = n / 2 - 1; i >= 0; --i) {
+    sift_down(A, i, n - 1);
+  }
+}
+```
+
 ## Removemax
 
 - Extracts the maximum element
@@ -67,6 +78,15 @@ void sift_down(std::vector<int> &A, int start, int end) {
 - Reduces heap size
 - Restores heap property (sift-down)
 - Time complexity: $O(\log n)$
+
+---
+
+```cpp
+  for (int i = n - 1; i > 0; --i) {
+    std::swap(A[0], A[i]);
+    sift_down(A, 0, i - 1);
+  }
+```
 
 ## Heapsort Algorithm
 
