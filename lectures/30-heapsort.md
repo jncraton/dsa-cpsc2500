@@ -29,6 +29,30 @@ learning_objectives:
 
 - Moves one element down to satisfy the heap property
 
+---
+
+```cpp
+void sift_down(std::vector<int> &A, int start, int end) {
+  int root = start;
+  while (root * 2 + 1 <= end) {
+    int left = root * 2 + 1;
+    int right = root * 2 + 2;
+
+    int larger_child = left;
+    if (right <= end && A[right] > A[left]) {
+      larger_child = right;
+    }
+    
+    if (A[root] < A[larger_child]) {
+      std::swap(A[root], A[larger_child]);
+      root = larger_child;
+    } else {
+      return;
+    }
+  }
+}
+```
+
 ## Buildheap
 
 - Transforms an arbitrary array into a heap
@@ -69,6 +93,10 @@ void heapsort(int A[], int n) {
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Xw2D9aJRBY4?si=JiEYUExJUJi5ELhx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
+[Heapsort Practice](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/Heapsort.html#heapsort-proficiency-practice)
 
 ## Complexity Analysis
 
