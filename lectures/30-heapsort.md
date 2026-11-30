@@ -25,14 +25,18 @@ learning_objectives:
   - Left child of $i$: $2i + 1$
   - Right child of $i$: $2i + 2$
 
-## Buildheap Operation
+## Sift Down
+
+- Moves one element down to satisfy the heap property
+
+## Buildheap
 
 - Transforms an arbitrary array into a heap
 - Works bottom-up from the last internal node
 - Time complexity: $O(n)$
 - Efficiently organizes data for extraction
 
-## Removemax Operation
+## Removemax
 
 - Extracts the maximum element
 - Swaps root with last element
