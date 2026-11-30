@@ -98,10 +98,17 @@ void build_heap(std::vector<int> &A) {
 ## Implementation
 
 ```cpp
-void heapsort(int A[], int n) {
-  MaxHeap H(A, n, n);
-  for (int i = 0; i < n; i++) {
-    H.removemax();
+void heapsort(std::vector<int> &A) {
+  int n = static_cast<int>(A.size());
+  if (n <= 1) {
+    return;
+  }
+
+  build_heap(A);
+
+  for (int i = n - 1; i > 0; --i) {
+    std::swap(A[0], A[i]);
+    sift_down(A, 0, i - 1);
   }
 }
 ```
@@ -122,8 +129,8 @@ void heapsort(int A[], int n) {
 
 - Time: $O(n \log n)$ (Best, Average, Worst)
 - Space: $O(1)$ (In-place)
-- Comparison: Slower than Quicksort by constant factor
-- Advantage: Guaranteed $O(n \log n)$ performance
+- Typically slower than Quicksort by constant factor
+- Guaranteed $O(n \log n)$ performance vs $O(n^2) for quicksort
 
 ## Special Case: k-Largest
 
@@ -138,4 +145,3 @@ void heapsort(int A[], int n) {
 - All records have same key
 - Removemax becomes $O(1)$
 - Total time: $O(n)$
-- Best-case performance for identical values
