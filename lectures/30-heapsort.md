@@ -139,7 +139,3 @@ void heapsort(int A[], int n) {
 - Removemax becomes $O(1)$
 - Total time: $O(n)$
 - Best-case performance for identical values
-
-## Exercise
-
-If an array has 100 elements, what is the time complexity to find the 5 largest elements using Heapsort?
