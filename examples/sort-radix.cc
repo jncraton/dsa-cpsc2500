@@ -1,14 +1,16 @@
-#include <print>
-#include <vector>
 #include <algorithm>
 #include <cmath>
+#include <print>
+#include <vector>
 
-void radix_sort(std::vector<int>& A) {
-  if (A.empty()) return;
+void radix_sort(std::vector<int> &A) {
+  if (A.empty())
+    return;
 
   int max_val = 0;
   for (int x : A) {
-    if (x > max_val) max_val = x;
+    if (x > max_val)
+      max_val = x;
   }
 
   int exp = 1;

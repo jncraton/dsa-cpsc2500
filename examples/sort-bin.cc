@@ -1,11 +1,12 @@
+#include <algorithm>
 #include <print>
 #include <vector>
-#include <algorithm>
 
-void binsort(std::vector<int>& A) {
+void binsort(std::vector<int> &A) {
   int max_val = 0;
   for (int x : A) {
-    if (x > max_val) max_val = x;
+    if (x > max_val)
+      max_val = x;
   }
 
   std::vector<std::vector<int>> bins(max_val + 1);

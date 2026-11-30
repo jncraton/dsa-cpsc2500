@@ -10,7 +10,7 @@ void quicksort_recursive(std::vector<int> &A, int first, int last) {
 
   // Choose a pivot (middle element)
   int pivot = A[first + (last - first) / 2];
-  
+
   // Partitioning logic
   int i = first;
   int j = last;
