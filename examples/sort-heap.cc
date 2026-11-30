@@ -1,0 +1,48 @@
+#include <print>
+#include <vector>
+
+void sift_down(std::vector<int> &A, int start, int end) {
+  int root = start;
+  while (root * 2 + 1 <= end) {
+    int left = root * 2 + 1;
+    int right = root * 2 + 2;
+    if (right <= end && A[right] > A[left]) {
+      left = right;
+    }
+    if (A[root] < A[left]) {
+      std::swap(A[root], A[left]);
+      root = left;
+    } else {
+      return;
+    }
+  }
+}
+
+void heapsort(std::vector<int> &A) {
+  int n = static_cast<int>(A.size());
+  if (n <= 1) {
+    return;
+  }
+
+  // Build max heap
+  for (int i = n / 2 - 1; i >= 0; i--) {
+    sift_down(A, i, n - 1);
+  }
+
+  // Extract elements
+  for (int i = n - 1; i > 0; i--) {
+    std::swap(A[0], A[i]);
+    sift_down(A, 0, i - 1);
+  }
+}
+
+int main() {
+  std::vector<int> data = {64, 34, 25, 12, 22, 11, 90};
+
+  heapsort(data);
+
+  for (int n : data) {
+    std::println("{}", n);
+  }
+  return 0;
+}
