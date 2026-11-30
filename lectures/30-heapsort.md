@@ -15,14 +15,6 @@ learning_objectives:
 
 ![Array-based Heap](https://upload.wikimedia.org/wikipedia/commons/c/c4/Binary_Heap_with_Array_Implementation.JPG)
 
-## Overview
-
-- Based on the heap data structure
-- Uses a complete binary tree
-- Balanced and space efficient
-- Array representation is highly efficient
-- All values available at start
-
 ## Heap Properties
 
 - Complete binary tree: filled level by level
@@ -37,7 +29,7 @@ learning_objectives:
 
 - Transforms an arbitrary array into a heap
 - Works bottom-up from the last internal node
-- Time complexity: $\Theta(n)$
+- Time complexity: $O(n)$
 - Efficiently organizes data for extraction
 
 ## Removemax Operation
@@ -69,6 +61,10 @@ void heapsort(int A[], int n) {
 ---
 
 ![Heap Sort](https://upload.wikimedia.org/wikipedia/commons/1/1b/Sorting_heapsort_anim.gif){height=428px}
+
+---
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Xw2D9aJRBY4?si=JiEYUExJUJi5ELhx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Complexity Analysis
 
