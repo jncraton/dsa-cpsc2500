@@ -46,7 +46,7 @@ learning_objectives:
 - Swaps root with last element
 - Reduces heap size
 - Restores heap property (sift-down)
-- Time complexity: $\Theta(\log n)$
+- Time complexity: $O(\log n)$
 
 ## Heapsort Algorithm
 
@@ -65,6 +65,10 @@ void heapsort(int A[], int n) {
   }
 }
 ```
+
+---
+
+![Heap Sort](https://upload.wikimedia.org/wikipedia/commons/1/1b/Sorting_heapsort_anim.gif){height=428px}
 
 ## Complexity Analysis
 
