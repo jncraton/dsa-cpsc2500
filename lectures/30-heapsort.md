@@ -11,6 +11,10 @@ learning_objectives:
 
 # Heapsort
 
+---
+
+![Array-based Heap](https://upload.wikimedia.org/wikipedia/commons/c/c4/Binary_Heap_with_Array_Implementation.JPG)
+
 ## Overview
 
 - Based on the heap data structure
