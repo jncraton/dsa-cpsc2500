@@ -6,12 +6,15 @@ void sift_down(std::vector<int> &A, int start, int end) {
   while (root * 2 + 1 <= end) {
     int left = root * 2 + 1;
     int right = root * 2 + 2;
+
+    int larger_child = left;
     if (right <= end && A[right] > A[left]) {
-      left = right;
+      larger_child = right;
     }
-    if (A[root] < A[left]) {
-      std::swap(A[root], A[left]);
-      root = left;
+
+    if (A[root] < A[larger_child]) {
+      std::swap(A[root], A[larger_child]);
+      root = larger_child;
     } else {
       return;
     }
