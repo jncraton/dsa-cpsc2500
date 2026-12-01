@@ -142,7 +142,7 @@ static void preorder(GTNode root) {
 
 ---
 
-![Graph with 3-cliques and 4-cliques highlightedq](https://upload.wikimedia.org/wikipedia/commons/d/d0/VR_complex.svg){height=540px}
+![Graph with 3-cliques and 4-cliques highlighted](https://upload.wikimedia.org/wikipedia/commons/d/d0/VR_complex.svg){height=540px}
 
 ## Adjacency Matrix
 
