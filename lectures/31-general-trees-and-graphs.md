@@ -26,6 +26,7 @@ learning_objectives:
 ## Terminology
 
 - Out-degree or branching factor is number of children per node
+- Binary tree is special case with branching factor of 2
 
 ## General Tree ADT
 
@@ -44,13 +45,12 @@ learning_objectives:
 
 - Visit root first
 - Visit subtrees left to right
-- Recursive approach
 
 ---
 
 ```cpp
 static void preorder(GTNode rt) {
-  PrintNode(rt);
+  visit(rt);
   if (!rt.isLeaf()) {
     GTNode temp = rt.leftmostChild();
     while (temp != null) {
@@ -60,6 +60,15 @@ static void preorder(GTNode rt) {
   }
 }
 ```
+
+## Postorder Traversal
+
+- Visit subtrees left to right
+- Visit root last
+
+## Inorder Traversal
+
+- No generally defined meaning for general trees
 
 # Graphs
 
