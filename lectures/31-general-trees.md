@@ -11,6 +11,10 @@ learning_objectives:
 
 # General Trees
 
+---
+
+![Tree](https://upload.wikimedia.org/wikipedia/commons/5/5f/Tree_(computer_science).svg){height=540px}
+
 ## Definition
 
 - Finite set of nodes
