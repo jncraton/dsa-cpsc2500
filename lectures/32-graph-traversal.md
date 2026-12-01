@@ -19,15 +19,15 @@ learning_objectives:
 
 ## Handling Cycles
 
-- Use a VISITED flag
-- Initialize all vertices as UNVISITED
-- Mark vertex as VISITED upon first encounter
+- Use a `visited` flag
+- Initialize all vertices as unvisited
+- Mark vertex as visited upon first encounter
 - Prevents infinite loops in cyclic graphs
 
 ## Complete Traversal
 
 - Start from an arbitrary vertex
-- If some vertices remain UNVISITED
+- If some vertices remain unvisited
 - Pick an unvisited vertex and restart
 - Ensures all components are visited
 
@@ -37,6 +37,10 @@ learning_objectives:
 - Uses a stack (implicitly via recursion)
 - Explores "deep" before "wide"
 - Good for finding paths or cycles
+
+---
+
+![DFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#depth-first-search)
 
 ## DFS Logic
 
@@ -71,6 +75,10 @@ How does DFS behave on a graph with a cycle?
 - Uses a queue (FIFO)
 - Explores "wide" before "deep"
 - Good for finding shortest paths in unweighted graphs
+
+---
+
+[BFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#breadth-first-search)
 
 ## BFS Logic
 
