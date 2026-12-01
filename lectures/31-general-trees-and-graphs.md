@@ -49,10 +49,10 @@ learning_objectives:
 ---
 
 ```cpp
-static void preorder(GTNode rt) {
-  visit(rt);
-  if (!rt.isLeaf()) {
-    GTNode temp = rt.leftmostChild();
+static void preorder(GTNode root) {
+  visit(root);
+  if (!root.isLeaf()) {
+    GTNode temp = root.leftmostChild();
     while (temp != null) {
       preorder(temp);
       temp = temp.rightSibling();
