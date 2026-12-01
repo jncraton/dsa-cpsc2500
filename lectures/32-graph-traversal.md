@@ -127,7 +127,3 @@ Which algorithm is better for finding the shortest path?
 | Strategy | Depth-first | Breadth-first |
 | Best Use Case | Pathfinding/Cycles | Shortest Path |
 | Memory | $O(\text{depth})$ | $O(\text{width})$ |
-
-## Exercise
-
-Implement a program that uses BFS to find the shortest path between two nodes in a small graph.
