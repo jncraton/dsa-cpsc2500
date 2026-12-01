@@ -74,6 +74,10 @@ static void preorder(GTNode root) {
 
 ---
 
+![[Seven Bridges of Konigsberg](https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg)](https://upload.wikimedia.org/wikipedia/commons/e/e5/Bridges_of_Konigsberg.png){height=540px}
+
+---
+
 ![Graph](https://upload.wikimedia.org/wikipedia/commons/5/5b/6n-graf.svg){height=540px}
 
 ## Definition
@@ -114,7 +118,6 @@ static void preorder(GTNode root) {
 
 - Edges can have associated costs or weights
 - Weights represent distance, time, or capacity
-- Weights are stored within the representation
 
 ---
 
@@ -124,12 +127,22 @@ static void preorder(GTNode root) {
 
 - Sparse: Few edges relative to vertices
 - Dense: Many edges relative to vertices
-- Complete: Every vertex connected to every other vertex
-- Clique: Subgraph where all vertices are connected
+
+## Complete Graph
+
+- Every vertex connected to every other vertex
 
 ---
 
-![Complete Graph](https://en.wikipedia.org/wiki/File:Complete_graph_K5.svg){height=540px}
+![Complete Graph](https://upload.wikimedia.org/wikipedia/commons/c/cf/Complete_graph_K5.svg){height=540px}
+
+## Clique
+
+- Subgraph where all vertices are connected
+
+---
+
+![Graph with 3-cliques and 4-cliques highlightedq](https://upload.wikimedia.org/wikipedia/commons/d/d0/VR_complex.svg){height=540px}
 
 ## Adjacency Matrix
 
@@ -139,13 +152,28 @@ static void preorder(GTNode root) {
 - Good for dense graphs
 - Fast edge lookups: $O(1)$
 
+---
+
+![Graph](https://upload.wikimedia.org/wikipedia/commons/2/28/6n-graph2.svg){height=400px}
+$\begin{pmatrix}
+2 & 1 & 0 & 0 & 1 & 0\\
+1 & 0 & 1 & 0 & 1 & 0\\
+0 & 1 & 0 & 1 & 0 & 0\\
+0 & 0 & 1 & 0 & 1 & 1\\
+1 & 1 & 0 & 1 & 0 & 0\\
+0 & 0 & 0 & 1 & 0 & 0
+\end{pmatrix}$
+
 ## Adjacency List
 
-- An array of linked lists
 - Each index $i$ stores a list of neighbors for vertex $i$
 - Space complexity: $O(|\mathbf{V}| + |\mathbf{E}|)$
 - Good for sparse graphs
 - Efficient for iterating over neighbors
+
+---
+
+![{b, c}, {a, c}, {a, b}](https://upload.wikimedia.org/wikipedia/commons/2/26/Simple_cycle_graph.svg)
 
 ## Comparison
 
@@ -156,10 +184,6 @@ static void preorder(GTNode root) {
 | Neighbor Iteration | $O(|\mathbf{V}|)$ | $O(\text{degree}(v))$ |
 | Best Use Case | Dense Graphs | Sparse Graphs |
 
-## Exercise
-
-Given a graph with 5 vertices and 3 edges, calculate the total space required for an adjacency matrix if each entry is 4 bytes.
-
-## Exercise
+---
 
 Which representation is better for a social network with 1 million users where each user has an average of 100 friends?
