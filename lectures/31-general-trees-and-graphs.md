@@ -63,6 +63,10 @@ static void preorder(GTNode rt) {
 
 # Graphs
 
+---
+
+![Graph](https://upload.wikimedia.org/wikipedia/commons/5/5b/6n-graf.svg){height=540px}
+
 ## Definition
 
 - A graph $G = (V, E)$
@@ -72,11 +76,11 @@ static void preorder(GTNode rt) {
 
 ## Terminology
 
-- Incident: Edge connects a vertex
-- Adjacen*: Two vertices connected by an edge
-- Degree: Number of edges incident to a vertex
-- Path: Sequence of vertices connected by edges
-- Cycle: Path that starts and ends at the same vertex
+- An edge connecting a vertex is **incident** to it
+- Two vertices connected by an edge are **adjacent**
+- Number of edges incident to a vertex is its **degree**
+- A Sequence of vertices connected by edges is a **path**
+- A path that starts and ends at the same vertex is a **cycle**
 
 ## Directed vs Undirected
 
@@ -85,11 +89,27 @@ static void preorder(GTNode rt) {
 - In-degree: Number of edges coming into a vertex
 - Out-degree: Number of edges going out from a vertex
 
+---
+
+![Undirected Graph](https://upload.wikimedia.org/wikipedia/commons/b/bf/Undirected.svg){height=540px}
+
+---
+
+![Directed Graph (Digraph)](https://upload.wikimedia.org/wikipedia/commons/a/a2/Directed.svg){height=540px}
+
+## Tree
+
+- A connected acyclic undirected graph
+
 ## Weighted Graphs
 
 - Edges can have associated costs or weights
 - Weights represent distance, time, or capacity
 - Weights are stored within the representation
+
+---
+
+![Weighted Graph](https://upload.wikimedia.org/wikipedia/commons/f/f0/Weighted_network.svg){height=540px}
 
 ## Sparse vs Dense
 
@@ -98,11 +118,15 @@ static void preorder(GTNode rt) {
 - Complete: Every vertex connected to every other vertex
 - Clique: Subgraph where all vertices are connected
 
+---
+
+![Complete Graph](https://en.wikipedia.org/wiki/File:Complete_graph_K5.svg){height=540px}
+
 ## Adjacency Matrix
 
 - A $|\mathbf{V}| \times |\mathbf{V}|$ 2D array
 - `matrix[i][j]` stores weight of edge $(i, j)$
-- Space complexity: $\Theta(|\mathbf{V}|^2)$
+- Space complexity: $O(|\mathbf{V}|^2)$
 - Good for dense graphs
 - Fast edge lookups: $O(1)$
 
@@ -110,7 +134,7 @@ static void preorder(GTNode rt) {
 
 - An array of linked lists
 - Each index $i$ stores a list of neighbors for vertex $i$
-- Space complexity: $\Theta(|\mathbf{V}| + |\mathbf{E}|)$
+- Space complexity: $O(|\mathbf{V}| + |\mathbf{E}|)$
 - Good for sparse graphs
 - Efficient for iterating over neighbors
 
@@ -118,7 +142,7 @@ static void preorder(GTNode rt) {
 
 | Feature | Adjacency Matrix | Adjacency List |
 | --- | --- | --- |
-| Space | $\Theta(|\mathbf{V}|^2)$ | $\Theta(|\mathbf{V}| + |\mathbf{E}|)$ |
+| Space | $O(|\mathbf{V}|^2)$ | $O(|\mathbf{V}| + |\mathbf{E}|)$ |
 | Edge Lookup | $O(1)$ | $O(\text{degree}(v))$ |
 | Neighbor Iteration | $O(|\mathbf{V}|)$ | $O(\text{degree}(v))$ |
 | Best Use Case | Dense Graphs | Sparse Graphs |
