@@ -9,9 +9,7 @@ struct Vertex {
 class Graph {
   std::list<Vertex> vertices;
 
-  auto vertexAt(int index) {
-    return std::next(vertices.begin(), index);
-  }
+  auto vertexAt(int index) { return std::next(vertices.begin(), index); }
 
 public:
   int addVertex(int data) {
@@ -20,8 +18,7 @@ public:
   }
 
   void addEdge(int from, int to) {
-    if (from < 0 || to < 0 ||
-        from >= static_cast<int>(vertices.size()) ||
+    if (from < 0 || to < 0 || from >= static_cast<int>(vertices.size()) ||
         to >= static_cast<int>(vertices.size()))
       return;
 
@@ -29,7 +26,7 @@ public:
   }
 
   void print() const {
-    for (auto& vertex : vertices) {
+    for (auto &vertex : vertices) {
       std::print("{}: ", vertex.data);
 
       for (int destination : vertex.edges) {
