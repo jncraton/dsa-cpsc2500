@@ -187,7 +187,8 @@ void BFS(Graph& G, int start) {
         }
         PostVisit(G, v);
     }
-}```
+}
+```
 
 ---
 
