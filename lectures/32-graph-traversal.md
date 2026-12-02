@@ -80,10 +80,6 @@ How does DFS behave on a graph with a cycle?
 
 ---
 
-[BFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#breadth-first-search)
-
----
-
 ![Maze BFS](https://upload.wikimedia.org/wikipedia/commons/f/f5/BFS-Algorithm_Search_Way.gif)
 
 ## BFS Logic
@@ -126,24 +122,11 @@ void BFS(Graph& G, int start) {
 
 ---
 
+[BFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#breadth-first-search)
+
+---
+
 Which algorithm is better for finding the shortest path?
-
-## Complexity Analysis
-
-- Time Complexity: $O(|V| + |E|)$
-- Each vertex visited once
-- Each edge explored once
-- Space Complexity: $O(|V|)$
-- Depends on stack/queue size
-
-## Comparison
-
-| Feature | DFS | BFS |
-| --- | --- | --- |
-| Data Structure | Stack (Recursion) | Queue |
-| Strategy | Depth-first | Breadth-first |
-| Best Use Case | Pathfinding/Cycles | Shortest Path |
-| Memory | $O(\text{depth})$ | $O(\text{width})$ |
 
 ---
 
