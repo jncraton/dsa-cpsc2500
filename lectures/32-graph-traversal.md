@@ -27,8 +27,6 @@ learning_objectives:
 ## Complete Traversal
 
 - Start from an arbitrary vertex
-- If some vertices remain unvisited
-- Pick an unvisited vertex and restart
 - Ensures all components are visited
 
 ## Depth-First Search
@@ -36,11 +34,6 @@ learning_objectives:
 - Follows one branch to its conclusion
 - Uses a stack (implicitly via recursion)
 - Explores "deep" before "wide"
-- Good for finding paths or cycles
-
----
-
-[DFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#depth-first-search)
 
 ---
 
@@ -56,18 +49,23 @@ learning_objectives:
 ## DFS Implementation
 
 ```cpp
-static void DFS(Graph G, int v) {
+void DFS(Graph& G, int v, std::unordered_set<int>& visited) {
+    if (visited.contains(v)) {
+        return;
+    }
+    visited.insert(v);
+
     PreVisit(G, v);
-    G.setValue(v, VISITED);
-    int[] nList = G.neighbors(v);
-    for (int i = 0; i < nList.length; i++) {
-      if (G.getValue(nList[i]) != VISITED) {
-        DFS(G, nList[i]);
-      }
+    for (int neighbor : G.neighbors(v)) {
+        DFS(G, neighbor, visited);
     }
     PostVisit(G, v);
 }
 ```
+
+---
+
+[DFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#depth-first-search)
 
 ---
 
@@ -104,24 +102,27 @@ How does DFS behave on a graph with a cycle?
 ## BFS Implementation
 
 ```cpp
-static void BFS(Graph G, int v) {
-    LQueue Q = new LQueue(G.nodeCount());
-    Q.enqueue(v);
-    G.setValue(v, VISITED);
-    while (Q.length() > 0) {
-      v = (Integer) Q.dequeue();
-      PreVisit(G, v);
-      int[] nList = G.neighbors(v);
-      for (int i = 0; i < nList.length; i++) {
-        if (G.getValue(nList[i]) != VISITED) {
-          G.setValue(nList[i], VISITED);
-          Q.enqueue(nList[i]);
+void BFS(Graph& G, int start) {
+    std::queue<int> frontier;
+    std::unordered_set<int> visited;
+
+    visited.insert(start);
+    frontier.push(start);
+
+    while (!frontier.empty()) {
+        int v = frontier.front();
+        frontier.pop();
+
+        PreVisit(G, v);
+        for (int neighbor : G.neighbors(v)) {
+            if (!visited.contains(neighbor)) {
+                visited.insert(neighbor);
+                frontier.push(neighbor);
+            }
         }
-      }
-      PostVisit(G, v);
+        PostVisit(G, v);
     }
-}
-```
+}```
 
 ---
 
