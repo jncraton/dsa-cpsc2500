@@ -40,7 +40,11 @@ learning_objectives:
 
 ---
 
-![DFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#depth-first-search)
+[DFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#depth-first-search)
+
+---
+
+![Maze DFS](https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/MAZE_30x20_DFS.ogv/MAZE_30x20_DFS.ogv.480p.vp9.webm)
 
 ## DFS Logic
 
@@ -79,6 +83,10 @@ How does DFS behave on a graph with a cycle?
 ---
 
 [BFS Interactive Example](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html#breadth-first-search)
+
+---
+
+![Maze BFS](https://upload.wikimedia.org/wikipedia/commons/f/f5/BFS-Algorithm_Search_Way.gif)
 
 ## BFS Logic
 
@@ -135,3 +143,7 @@ Which algorithm is better for finding the shortest path?
 | Strategy | Depth-first | Breadth-first |
 | Best Use Case | Pathfinding/Cycles | Shortest Path |
 | Memory | $O(\text{depth})$ | $O(\text{width})$ |
+
+---
+
+![Game Trees](https://upload.wikimedia.org/wikipedia/commons/d/da/Tic-tac-toe-game-tree.svg)
