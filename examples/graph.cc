@@ -25,6 +25,13 @@ public:
     vertexAt(from)->edges.push_front(to);
   }
 
+  const std::list<int>& neighbors(int index) const {
+    if (index < 0 || index >= static_cast<int>(vertices.size()))
+      throw std::out_of_range("invalid vertex index");
+
+    return std::next(vertices.cbegin(), index)->edges;
+  }
+
   void print() const {
     for (auto &vertex : vertices) {
       std::print("{}: ", vertex.data);
@@ -50,4 +57,8 @@ int main() {
   graph.addEdge(second, third);
 
   graph.print();
+
+  for (int neighbor : graph.neighbors(first)) {
+    std::print("{} ", neighbor);
+  }
 }
