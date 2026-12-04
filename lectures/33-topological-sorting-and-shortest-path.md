@@ -119,13 +119,3 @@ void topsortBFS(Graph G) {
 | --- | --- | --- |
 | Dijkstra (Scan) | $\Theta(V^2)$ | Dense Graphs |
 | Dijkstra (Heap) | $\Theta((V+E) \log E)$ | Sparse Graphs |
-
----
-
-## Exercise
-
-Given a set of tasks with dependencies, write a program to output a valid execution order.
-
-## Exercise
-
-Find the shortest path between two cities in a weighted road network using Dijkstra's algorithm.
