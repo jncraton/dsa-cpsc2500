@@ -10,6 +10,10 @@ learning_objectives:
 
 # Topological Sort
 
+---
+
+[Open Pedagogy Student Perception Survey](https://docs.google.com/forms/d/e/1FAIpQLScCjqbInQdsU2yLYSclNuO3zxXU_xEwL4lcBatc-JOpeN4Z-g/viewform)
+
 ## Problem Definition
 
 - Schedule tasks with prerequisites
