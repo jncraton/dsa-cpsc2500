@@ -105,6 +105,10 @@ void topsortBFS(Graph G) {
 - Process vertices in order of distance
 - Update neighbors: $D(w) = \min(D(w), D(v) + \text{weight}(v, w))$
 
+---
+
+![Dijkstra's Algorithm](https://upload.wikimedia.org/wikipedia/commons/2/23/Dijkstras_progress_animation.gif)
+
 ## Dijkstra (Simple)
 
 - Scan all vertices to find minimum $D(v)$
@@ -121,5 +125,5 @@ void topsortBFS(Graph G) {
 
 | Algorithm | Complexity | Best Use Case |
 | --- | --- | --- |
-| Dijkstra (Scan) | $\Theta(V^2)$ | Dense Graphs |
-| Dijkstra (Heap) | $\Theta((V+E) \log E)$ | Sparse Graphs |
+| Dijkstra (Scan) | $O(V^2)$ | Dense Graphs |
+| Dijkstra (Heap) | $O((V+E) \log E)$ | Sparse Graphs |
